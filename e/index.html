@@ -59,6 +59,12 @@
     open: "Add to iPlan", ics: "Add to phone calendar", get: "Don't have iPlan? <a href='https://apps.apple.com/app/id6826549893'>Get it on the App Store</a>",
     bad: "This link is incomplete.", title: "Event from iPlan"
   };
+  // Android phones get iPlan from Google Play instead of the App Store.
+  if (/android/i.test(navigator.userAgent)) {
+    var play = "https://play.google.com/store/apps/details?id=com.omar.iplan";
+    T.get = ar ? "ما عندك iPlan؟ <a href='" + play + "'>حمّله من Google Play</a>"
+               : "Don't have iPlan? <a href='" + play + "'>Get it on Google Play</a>";
+  }
   document.title = T.title;
   var payload = location.hash.slice(1);
   var ev = null;

@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.omar.iplan",
+      "sha256_cert_fingerprints": ["A8:15:1B:A0:64:4F:AB:5F:07:86:E7:EB:3C:C1:A1:54:81:0C:24:A6:0C:8D:82:4E:5D:94:19:C9:11:38:C4:EC"]
+    }
+  }
+]
